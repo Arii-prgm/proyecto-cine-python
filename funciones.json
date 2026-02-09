@@ -1,0 +1,71 @@
+[
+    {
+        "id": "P01",
+        "titulo": "Volver al futuro",
+        "hora": "17:00",
+        "tarifa": 5.0
+    },
+    {
+        "id": "P02",
+        "titulo": "E.T., el extraterrestre",
+        "hora": "15:00",
+        "tarifa": 4.5
+    },
+    {
+        "id": "P03",
+        "titulo": "Jurassic Park",
+        "hora": "20:30",
+        "tarifa": 5.5
+    },
+    
+    {
+        "id": "P05",
+        "titulo": "Titanic",
+        "hora": "21:00",
+        "tarifa": 6.0
+    },
+    {
+        "id": "P06",
+        "titulo": "El rey le\u00f3n",
+        "hora": "16:00",
+        "tarifa": 4.5
+    },
+    {
+        "id": "P07",
+        "titulo": "Rocky",
+        "hora": "19:30",
+        "tarifa": 5.0
+    },
+    {
+        "id": "P08",
+        "titulo": "Los cazafantasmas",
+        "hora": "14:30",
+        "tarifa": 4.0
+    },
+    {
+        "id": "P09",
+        "titulo": "Star Wars: Episodio IV - Una nueva esperanza",
+        "hora": "20:00",
+        "tarifa": 5.5
+    },
+    
+    {
+        "titulo": "LA BELLA Y LA BESTIA",
+        "hora": "16:30",
+        "id": "P03",
+        "tarifa": "3.0"
+    },
+    
+    {
+        "titulo": "CANTINFLA",
+        "hora": "13:00",
+        "id": "3",
+        "tarifa": "3"
+    },
+    {
+        "titulo": "DRAGON BALL",
+        "hora": "11:00",
+        "id": "3",
+        "tarifa": "4"
+    }
+]
